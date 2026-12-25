@@ -22,7 +22,7 @@ h1{font-size:2.2rem!important;letter-spacing:-.02em}h3{font-size:1.2rem!importan
 .tile.win{border:2px solid #00897b;background:#f1faf8}
 .ok{color:#0a7d33;font-weight:600}.no{color:#b3261e;font-weight:600}
 .verdict{margin-top:14px;border-radius:8px;background:#f3f5f8;padding:14px 18px;color:#1c2333}
-@media(max-width:1000px){[data-testid=stHorizontalBlock]{flex-wrap:wrap}[data-testid=stColumn]{min-width:100%}}
+@media(max-width:1200px){[data-testid=stHorizontalBlock]{flex-wrap:wrap}[data-testid=stColumn]{min-width:100%}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.grid .h{display:none}}
 </style>""", unsafe_allow_html=True)
 
