@@ -2,6 +2,8 @@
 
 A daily risk limit for **Logitech International** (SIX: LOGN) that reads two clocks at once: the market regime and the results calendar.
 
+**Live dashboard:** https://logitech-regime-risk.streamlit.app
+
 > **Question:** Which part of a stock's risk can you know the evening before?
 
 ![Time machine](docs/time-machine.png)
